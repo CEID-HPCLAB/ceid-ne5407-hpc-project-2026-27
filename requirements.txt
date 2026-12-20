@@ -1,0 +1,15 @@
+# Install the CPU build of PyTorch first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# then:
+#   pip install -r requirements.txt
+# Pin the exact versions you used (pip freeze) in the requirements.txt you submit.
+
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+pandas>=2.1
+matplotlib>=3.8
+mpi4py>=3.1
+termcolor
+pytest
+torcpy==0.1.1

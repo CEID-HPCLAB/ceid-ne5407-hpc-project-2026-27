@@ -1,0 +1,8 @@
+bin/
+data/
+*.kmf
+*.kmf.centers
+results/*.centroids
+results/*.labels
+*.nsys-rep
+*.sqlite

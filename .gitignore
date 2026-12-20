@@ -1,0 +1,15 @@
+# data is never committed
+data/
+*.csv
+*.csv.gz
+*.zip
+*.f32
+*.npy
+
+# runs
+*.db
+figures/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
